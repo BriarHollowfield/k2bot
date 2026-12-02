@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Використання cookie-файлів</title>
+  <!-- page: cookies / rev.2 -->
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --ck-top: #0e1626;
+      --ck-low: #1d2940;
+      --ck-text: #ccd6e4;
+      --ck-title: #f2f6fb;
+      --ck-link: #4cc0f0;
+      --ck-border: #2c3d56;
+      --ck-th: #1d2940;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --ck-top: #fafbfd;
+        --ck-low: #e9edf3;
+        --ck-text: #35465e;
+        --ck-title: #16233a;
+        --ck-link: #067cc4;
+        --ck-border: #ccd6e4;
+        --ck-th: #e3e8ef;
+      }
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, var(--ck-top) 0%, var(--ck-low) 100%);
+      color: var(--ck-text);
+      line-height: 1.65;
+    }
+
+    .ck-frame {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 44px 22px 60px;
+    }
+
+    h1 {
+      margin-bottom: 22px;
+      color: var(--ck-title);
+      font-size: 28px;
+    }
+
+    h2 {
+      margin: 30px 0 10px;
+      color: var(--ck-title);
+      font-size: 19px;
+    }
+
+    p, td {
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    table {
+      width: 100%;
+      margin: 14px 0 24px;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 9px 11px;
+      border: 1px solid var(--ck-border);
+      text-align: left;
+      font-size: 14px;
+    }
+
+    th {
+      background: var(--ck-th);
+      color: var(--ck-title);
+    }
+
+    a {
+      color: var(--ck-link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .ck-return {
+      display: inline-block;
+      margin-top: 34px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="ck-frame">
+    <h1>Використання cookie-файлів</h1>
+
+    <p>Cookies — це маленькі текстові записи, які браузер зберігає під час відвідування сайту. Ми вдаємося до них економно: тільки щоб сторінка працювала коректно та щоб збирати знеособлену статистику.</p>
+
+    <h2>Які саме cookies задіюються</h2>
+    <table>
+      <tr><th>Тип</th><th>Призначення</th></tr>
+      <tr><td>Технічно необхідні</td><td>Відповідають за базову роботу сторінки. Вимкнути їх неможливо без втрати працездатності сайту.</td></tr>
+      <tr><td>Аналітичні</td><td>Знеособлена статистика візитів: кількість переходів, тип пристрою. Потрібні, щоб розуміти результативність сторінки.</td></tr>
+      <tr><td>Facebook Pixel (Meta)</td><td>Рекламно-аналітичні cookies від Meta: підрахунок ефективності кампаній, знеособлена статистика дій на сайті, ремаркетинг.</td></tr>
+    </table>
+
+    <h2>Керування cookies</h2>
+    <p>Заблокувати чи стерти cookies можна у параметрах вашого браузера (розділ «Конфіденційність» / «Privacy»). На головну функцію сайту — перехід за кнопкою в Telegram — це жодним чином не вплине.</p>
+
+    <h2>Facebook Pixel (Meta)</h2>
+    <p>Для вимірювання віддачі від реклами сайт використовує Facebook Pixel — рішення від Meta. Воно розміщує рекламно-аналітичні cookies і записує знеособлені відомості про дії відвідувача: перегляд сторінок, кліки по кнопках, тип пристрою.</p>
+    <p>Робота з цими даними відбувається згідно з <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Політикою конфіденційності Meta</a>. Відстеження відключається у налаштуваннях браузера або профілю Facebook.</p>
+
+    <h2>Cookies сторонніх сервісів</h2>
+    <p>Зовнішні платформи (насамперед Facebook Pixel від Meta і Telegram) здатні встановлювати власні cookies та обробляти інформацію за власними правилами. Доступу до цих файлів у нас немає, керувати ними ми не можемо.</p>
+
+    <a class="ck-return" href="index.html">← На головну</a>
+  </div>
+</body>
+</html>
